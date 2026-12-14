@@ -1,14 +1,13 @@
 ## Experience
  
 ### Research Analyst
-**Centre for Economic Future, Shiv Nadar University, Delhi NCR** | *Aug 2026 – Present*  
-**Investigator:** [Dr. Indranil Sen Gupta](https://snu.edu.in/faculty/indranil-sen-gupta/)
- 
-- Produced forecasts for inflation, growth, and monetary-policy rate paths using a wide range of Bloomberg Terminal datasets, including CPI, WPI, FX, fixed income, and other macroeconomic indicators.
-- Analysed commodity and supply-side drivers (cotton, sugar, edible oils, crop output, reservoir levels, ENSO indicators, MSP policy) using ICE, ISMA, SEA, and FAO data to assess CPI pass-through and monetary-policy implications.
-- Wrote macro research notes and built charts on inflation, FX, and monetary policy; tracked CPI, GDP, and BoP releases.
-- Compiled a directory of ~15.6K Bloomberg datasets across macro, FX, and other asset classes.
-- Conducted an introductory Bloomberg Terminal workshop for UG, MBA, and MSc students.
+**Centre for Economic Futures, Shiv Nadar University, Delhi NCR** | *Aug 2026 – Present*  
+**Investigator:** [Indranil Sen Gupta](https://snu.edu.in/faculty/indranil-sen-gupta/)
+
+- Co-authored *The Bharat Story: Three Macro Themes, India Fixed Income & FX Outlook* (Dec 2026), the 24-page inaugural report launching the Centre for policymakers and mutual funds; modeled FY27–28 GDP, CPI, rates, and INR forecasts, and built 71 charts and 9 tables (Bloomberg, RBI, MoSPI, IMF, BIS).
+- Built an 18-variable monthly composite leading indicator model (10-year history), a banking liquidity framework, and an ENSO/CWC reservoir-based agricultural model to forecast growth, food inflation, and RBI rate paths.
+- Analyzed 25+ years of FX-adjusted returns across 8+ global markets (India, US, BRICS/TIMS), 35-year index churn, consensus earnings revisions, and 1Y-forward P/E valuations across 15+ stocks in 5 core sectors.
+- Compiled a directory of ~15.6K Bloomberg datasets across macro and FX asset classes and led a hands-on Bloomberg Terminal workshop for 3 student cohorts (UG, MBA, and MSc).
  
 ### Summer Research Intern
 **[BITS Pilani, Goa Campus](https://www.bits-pilani.ac.in/goa/)** | *Jun 2025 – Jul 2025*  
