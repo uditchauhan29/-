@@ -5,7 +5,7 @@ title: Research
 
 ## Research
 
-- **The Bharat Story: Three Macro Themes, India Fixed Income & FX Outlook** *(Dec 2026)*  
+- **[The Bharat Story: Three Macro Themes, India Fixed Income & FX Outlook](https://github.com/uditchauhan29/Projects/blob/main/The_Bharat_Story.pdf)** *(Dec 2026)*  
   *Co-author:* [Indranil Sen Gupta](https://snu.edu.in/faculty/indranil-sen-gupta/) | *Institution:* Centre for Economic Futures, Shiv Nadar University  
   **Abstract:** As the inaugural flagship report launching the Centre for Economic Futures, this 24-page cross-asset outlook examines India's structural transition into a phase of economic consolidation—forecasting 6.5% long-run real GDP growth (8.5% nominal USD growth) and a US$23.3 trillion economy by 2047. Synthesizing multi-decade datasets across Bloomberg, RBI, MoSPI, IMF, and BIS, we outline three core investment themes across rates, currencies, and equities: (1) a tactical bullish stance on Indian government bonds (targeting 10Y G-sec yields at 6.75% by June 2027) supported by counter-cyclical fiscal credibility and receding supply-led inflation risks; (2) a medium-term bearish view on the INR (3.5% annual depreciation toward ₹95/USD by March 2028) given chronic current account deficits and sub-optimal reserve import cover; and (3) an equity shift from breakout growth toward trend compounding led by banks, rural demand, and mass-market consumption.
 
